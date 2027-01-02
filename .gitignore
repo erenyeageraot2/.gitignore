@@ -224,6 +224,7 @@ all_laps.csv
 clean_laps.csv
 wet_laps.csv
 laps.csv
+.venv/
 __marimo__/
 
 # Streamlit
