@@ -221,6 +221,9 @@ cache/
 
 races/
 all_laps.csv
+clean_laps.csv
+wet_laps.csv
+laps.csv
 __marimo__/
 
 # Streamlit
