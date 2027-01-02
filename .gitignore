@@ -218,6 +218,9 @@ tempCodeRunnerFile.py
 marimo/_static/
 marimo/_lsp/
 cache/
+
+races/
+all_laps.csv
 __marimo__/
 
 # Streamlit
